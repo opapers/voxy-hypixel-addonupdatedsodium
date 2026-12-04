@@ -21,7 +21,7 @@ Without this addon, Voxy treats all lobbies/islands in a server as one single wo
 ## Requirements
 - **Fabric Loader**
 - **Voxy** (Beta) 0.2.21 or newer
-- **Sodium**: whichever version your Voxy build supports (this addon doesn't pin Sodium itself; Voxy does)
+- **Sodium** 0.9.3 (the version Voxy 0.2.21 supports; Voxy, not this addon, sets the allowed Sodium range)
 - **Fabric API**
 
 *Note: The [HM-API](https://github.com/AzureAaron/HM-API) is bundled within the mod, so you do NOT need to download it separately.*
